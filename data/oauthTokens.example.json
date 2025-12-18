@@ -1,0 +1,14 @@
+{
+  "<guild_id>": {
+    "token_type": "Bearer",
+    "access_token": "REDACTED_ACCESS_TOKEN",
+    "expires_in": 604800,
+    "refresh_token": "REDACTED_REFRESH_TOKEN",
+    "scope": "",
+    "guild": {
+      "id": "<guild_id>",
+      "name": "<guild_name>",
+      "owner_id": "<owner_id>"
+    }
+  }
+}

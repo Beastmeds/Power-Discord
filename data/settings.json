@@ -1,0 +1,23 @@
+{
+  "antiLink": {
+    "enabled": false,
+    "mode": "delete"
+  },
+  "antiSticker": {
+    "enabled": false,
+    "mode": "delete"
+  },
+  "blacklist": [],
+  "broadcast": {
+    "enabled": false
+  },
+  "selfPromoteAllowed": false,
+  "welcome": {
+    "enabled": true,
+    "message": "Allo"
+  },
+  "allowStickerSave": true,
+  "modLog": {
+    "channelId": null
+  }
+}
